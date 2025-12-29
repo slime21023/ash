@@ -1,0 +1,20 @@
+name = "slime20123/ash"
+version = "0.1.0"
+description = "The mcp tool library"
+authors = ["KevinChueh"]
+license = "MIT"
+repository = "https://github.com/slime21023/ash"
+
+includes = [
+  "pesde.toml",
+  "ash/**",
+  "README.md",
+  "LICENSE",
+]
+
+[target]
+environment = "lune"
+lib = "ash/init.luau"
+
+[indices]
+default = "https://github.com/pesde-pkg/index"
